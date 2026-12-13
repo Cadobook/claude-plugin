@@ -1,3 +1,5 @@
+<p align="center"><a href="https://cadobook.com"><img src="assets/banner.png" alt="Cadobook: quotes, invoices and bookings for service businesses, straight from your AI chat." width="100%"></a></p>
+
 # Cadobook for Claude
 
 Cadobook keeps the customers, quotes, invoices and request forms of a service business: plumbers, cleaners, electricians, landscapers, photographers and anyone else who quotes jobs and sends invoices. With this plugin, you run it by talking to Claude.
