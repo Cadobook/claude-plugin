@@ -1,6 +1,6 @@
 ---
 name: create-form
-description: Make a Cadobook request form customers fill in (with photos) to ask for a quote or book a job, and get its link. Use for "make a quote request form", "I want customers to send photos", "booking form for my website".
+description: Make a Cadobook request form customers fill in (with photos) to ask for a quote, and get its link. Use for "make a quote request form", "I want customers to send photos". For customers picking an appointment time, use booking-link instead.
 ---
 
 # Create a request form
