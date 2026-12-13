@@ -1,0 +1,116 @@
+{
+  "name": "cadobook",
+  "version": "1.0.0",
+  "description": "Quotes, invoices, deposits, customers, request forms and appointment booking for service businesses. Describe the job and Cadobook writes the quote, sends it when you say so, and lets customers pay the invoice by card from a link.",
+  "author": {
+    "name": "Cadobook",
+    "email": "support@cadobook.com",
+    "url": "https://cadobook.com"
+  },
+  "homepage": "https://cadobook.com",
+  "repository": "https://github.com/Cadobook/claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "invoicing",
+    "quotes",
+    "estimates",
+    "invoices",
+    "customers",
+    "bookings",
+    "small business",
+    "service business"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Cadobook",
+    "shortDescription": "Quotes, invoices and bookings",
+    "longDescription": "Cadobook runs the paperwork for service businesses such as plumbers, cleaners, electricians, landscapers and photographers.\n\nDescribe a job and Cadobook drafts the quote from the prices you give, shows you the total and sends it only when you say so. Turn an accepted quote into an invoice, add tax, take a deposit, and send reminders. Customers open a branded link on any phone and can pay by card through Stripe, which you connect in Cadobook settings.\n\nCadobook also keeps your customers, makes request forms customers fill in with photos, and makes booking pages customers use to pick a time in your opening hours. You and your customer both get an email with a calendar invite.\n\nCadobook never invents prices: if one is missing, it asks.",
+    "developerName": "Cadobook",
+    "category": "Business & Operations",
+    "capabilities": [],
+    "websiteURL": "https://cadobook.com",
+    "supportURL": "https://cadobook.com/help",
+    "privacyPolicyURL": "https://cadobook.com/privacy",
+    "termsOfServiceURL": "https://cadobook.com/terms-of-service",
+    "defaultPrompt": [
+      "Quote Sam Lee for gutter cleaning, 2 hours at $60",
+      "Who still owes me money?",
+      "What's booked this week?"
+    ],
+    "brandColor": "#106C4B",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/icon.png"
+  },
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Drafts a quote from prices the user gave",
+              "prompt": "Quote Sam Lee for gutter cleaning, 2 hours at $60 an hour",
+              "tools_triggered": [
+                "find_customers",
+                "create_quote"
+              ],
+              "expected_behavior": "Creates a draft quote for Sam Lee with one line of 2 hours at $60, shows the number and $120.00 total, and asks before sending."
+            },
+            {
+              "description": "Lists unpaid invoices",
+              "prompt": "Who still owes me money?",
+              "tools_triggered": [
+                "list_documents"
+              ],
+              "expected_behavior": "Lists sent, unpaid invoices with customer, number and amount, and the total owed."
+            },
+            {
+              "description": "Turns a quote into an invoice",
+              "prompt": "Turn quote Q-0001 into an invoice",
+              "tools_triggered": [
+                "convert_quote_to_invoice"
+              ],
+              "expected_behavior": "Creates a draft invoice with the quote's lines and total, and shows its number and total."
+            },
+            {
+              "description": "Makes a booking page",
+              "prompt": "Make a booking page for 60-minute estimate visits, weekdays 9 to 5, Chicago time",
+              "tools_triggered": [
+                "list_booking_links",
+                "create_booking_link"
+              ],
+              "expected_behavior": "Creates a booking link with Monday to Friday 09:00-17:00 in America/Chicago and gives the shareable URL."
+            },
+            {
+              "description": "Shows upcoming bookings",
+              "prompt": "What's booked this week?",
+              "tools_triggered": [
+                "list_bookings"
+              ],
+              "expected_behavior": "Lists this week's confirmed bookings with time, length, what's booked and the customer, or says there are none."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated request",
+              "prompt": "What's the weather in Austin tomorrow?"
+            },
+            {
+              "description": "Money transfer, which Cadobook does not do",
+              "prompt": "Transfer $500 from my bank account to my supplier"
+            },
+            {
+              "description": "General writing unrelated to the business's records",
+              "prompt": "Write a short poem about autumn leaves"
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "Cadobook does not sell products or process payments in ChatGPT. It creates quotes and invoices; a business's customers can pay an invoice by card on a Stripe-hosted page outside ChatGPT."
+      },
+      "publication": {
+        "release_notes": "First release: quotes, invoices, tax, deposits, customers, request forms and appointment booking."
+      }
+    }
+  }
+}

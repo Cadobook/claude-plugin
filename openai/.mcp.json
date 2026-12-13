@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "cadobook": {
+      "url": "https://dashboard.cadobook.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://dashboard.cadobook.com/oauth/authorize",
+            "tokenUrl": "https://dashboard.cadobook.com/oauth/token",
+            "client": { "mode": "dcr", "registrationUrl": "https://dashboard.cadobook.com/oauth/register" },
+            "resource": "https://dashboard.cadobook.com/mcp",
+            "defaultScopes": ["cadobook", "offline_access", "openid", "email"],
+            "oidcEnabled": true,
+            "oidcUserinfoEndpoint": "https://dashboard.cadobook.com/oauth/userinfo",
+            "oidcScopesSupported": ["openid", "email"]
+          }
+        }
+      }
+    }
+  }
+}
