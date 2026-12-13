@@ -21,7 +21,11 @@ The first time Claude uses it, you'll sign in to Cadobook with your email and ap
 ## What's inside
 
 - `.mcp.json`: the Cadobook connector (`https://dashboard.cadobook.com/mcp`, OAuth sign-in, no API keys).
-- `skills/`: quote-a-job, chase-unpaid and request-form, which guide Claude through each workflow.
+- `skills/`: one command per task, which you can also just ask for in plain words:
+  - Quotes and invoices: `/cadobook:create-quote`, `/cadobook:create-invoice`, `/cadobook:quote-to-invoice`, `/cadobook:send`, `/cadobook:edit-document`, `/cadobook:cancel-document`, `/cadobook:show-documents`
+  - Getting paid: `/cadobook:unpaid`, `/cadobook:mark-paid`, `/cadobook:summary`
+  - Customers: `/cadobook:find-customer`, `/cadobook:add-customer`, `/cadobook:customer-history`
+  - Request forms: `/cadobook:create-form`, `/cadobook:show-forms`, `/cadobook:show-submissions`, `/cadobook:quote-from-request`
 
 ## Support
 
