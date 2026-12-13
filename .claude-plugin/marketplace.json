@@ -1,0 +1,17 @@
+{
+  "name": "cadobook",
+  "owner": {
+    "name": "Cadobook",
+    "email": "support@cadobook.com"
+  },
+  "metadata": {
+    "description": "Cadobook's official plugin for Claude: quotes, invoices, customers and request forms."
+  },
+  "plugins": [
+    {
+      "name": "cadobook",
+      "source": "./",
+      "description": "Quotes, invoices, customers and request forms for service businesses."
+    }
+  ]
+}

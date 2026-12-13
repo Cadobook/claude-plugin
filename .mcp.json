@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cadobook": {
+      "type": "http",
+      "url": "https://dashboard.cadobook.com/mcp"
+    }
+  }
+}

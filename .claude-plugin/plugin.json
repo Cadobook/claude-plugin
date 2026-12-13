@@ -1,0 +1,16 @@
+{
+  "name": "cadobook",
+  "displayName": "Cadobook",
+  "version": "1.0.0",
+  "description": "Quotes, invoices, customers and request forms for service businesses. Describe the job and Cadobook writes the quote, sends it, and lets customers pay the invoice by card.",
+  "author": { "name": "Cadobook", "email": "support@cadobook.com", "url": "https://cadobook.com" },
+  "homepage": "https://cadobook.com",
+  "repository": "https://github.com/Cadobook/claude-plugin",
+  "license": "MIT",
+  "keywords": ["invoicing", "quotes", "estimates", "invoices", "customers", "small business", "service business", "stripe"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://cadobook.com/help",
+  "supportUrl": "https://cadobook.com/help",
+  "privacyPolicyUrl": "https://cadobook.com/privacy",
+  "termsOfServiceUrl": "https://cadobook.com/terms-of-service"
+}
