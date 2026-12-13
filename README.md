@@ -2,12 +2,13 @@
 
 # Cadobook for Claude
 
-Cadobook keeps the customers, quotes, invoices and request forms of a service business: plumbers, cleaners, electricians, landscapers, photographers and anyone else who quotes jobs and sends invoices. With this plugin, you run it by talking to Claude.
+Cadobook keeps the customers, quotes, invoices, request forms and bookings of a service business: plumbers, cleaners, electricians, landscapers, photographers and anyone else who quotes jobs and sends invoices. With this plugin, you run it by talking to Claude.
 
 - **Quote a job:** "Quote Sarah Lee for replacing a 40-gallon water heater, $1,450 parts and 3 hours at $95." Claude drafts the quote, shows you the total and sends it when you say so.
 - **Invoice and get paid:** turn an accepted quote into an invoice, or invoice work straight away. Customers get a link to view the invoice and, once you've connected Stripe in Cadobook, pay it by card.
 - **Chase what's owed:** "Who still owes me?" lists unpaid invoices and helps you send reminders or mark cash payments.
 - **Request forms:** make a form customers fill in with photos to ask for a quote, then share its link on your website.
+- **Bookings:** "Let customers book estimate visits, weekdays 9 to 5." Claude makes a booking page to share. Customers pick a free time, and you both get an email with a calendar invite. "What's on this week?" lists what's booked.
 
 Claude never invents prices. It asks you for any price it doesn't have, and it only sends something when you ask.
 
