@@ -1,4 +1,4 @@
-<p align="center"><a href="https://cadobook.com"><img src="assets/banner.png" alt="Cadobook: quotes, invoices and bookings for service businesses, straight from your AI chat." width="100%"></a></p>
+<p align="center"><a href="https://cadobook.com"><img src="assets/banner.png" alt="Cadobook" width="100%"></a></p>
 
 # Cadobook for Claude
 
