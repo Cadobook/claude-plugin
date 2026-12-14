@@ -25,7 +25,7 @@
   "interface": {
     "displayName": "Cadobook",
     "shortDescription": "Quotes, invoices and bookings",
-    "longDescription": "Cadobook runs the paperwork for service businesses such as plumbers, cleaners, electricians, landscapers and photographers.\n\nDescribe a job and Cadobook drafts the quote from the prices you give, shows you the total and sends it only when you say so. Turn an accepted quote into an invoice, add tax, take a deposit, and send reminders. Customers open a branded link on any phone and can pay by card through Stripe, which you connect in Cadobook settings.\n\nCadobook also keeps your customers, makes request forms customers fill in with photos, and makes booking pages customers use to pick a time in your opening hours. You and your customer both get an email with a calendar invite.\n\nCadobook never invents prices: if one is missing, it asks.",
+    "longDescription": "Cadobook runs the paperwork for service businesses such as plumbers, cleaners, electricians, landscapers and photographers.\n\nDescribe a job and the prices, and Cadobook drafts the quote, shows you the total, and you decide when to send it. Turn an accepted quote into an invoice, add tax, take a deposit, and send reminders. Customers open a branded link in their browser and can pay by card through Stripe, which you connect in Cadobook settings.\n\nCadobook also keeps your customers, makes request forms customers fill in with photos, and makes booking pages customers use to pick a time in your opening hours. When a customer books, you both get an email with a calendar invite.",
     "developerName": "Cadobook",
     "category": "Business & Operations",
     "capabilities": [],
