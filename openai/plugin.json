@@ -50,43 +50,31 @@
             {
               "description": "Drafts a quote from prices the user gave",
               "prompt": "Quote Sam Lee for gutter cleaning, 2 hours at $60 an hour",
-              "tools_triggered": [
-                "find_customers",
-                "create_quote"
-              ],
+              "tools_triggered": "find_customers, create_quote",
               "expected_behavior": "Creates a draft quote for Sam Lee with one line of 2 hours at $60, shows the number and $120.00 total, and asks before sending."
             },
             {
               "description": "Lists unpaid invoices",
               "prompt": "Who still owes me money?",
-              "tools_triggered": [
-                "list_documents"
-              ],
+              "tools_triggered": "list_documents",
               "expected_behavior": "Lists sent, unpaid invoices with customer, number and amount, and the total owed."
             },
             {
               "description": "Turns a quote into an invoice",
               "prompt": "Turn quote Q-0001 into an invoice",
-              "tools_triggered": [
-                "convert_quote_to_invoice"
-              ],
+              "tools_triggered": "convert_quote_to_invoice",
               "expected_behavior": "Creates a draft invoice with the quote's lines and total, and shows its number and total."
             },
             {
               "description": "Makes a booking page",
               "prompt": "Make a booking page for 60-minute estimate visits, weekdays 9 to 5, Chicago time",
-              "tools_triggered": [
-                "list_booking_links",
-                "create_booking_link"
-              ],
+              "tools_triggered": "list_booking_links, create_booking_link",
               "expected_behavior": "Creates a booking link with Monday to Friday 09:00-17:00 in America/Chicago and gives the shareable URL."
             },
             {
               "description": "Shows upcoming bookings",
               "prompt": "What's booked this week?",
-              "tools_triggered": [
-                "list_bookings"
-              ],
+              "tools_triggered": "list_bookings",
               "expected_behavior": "Lists this week's confirmed bookings with time, length, what's booked and the customer, or says there are none."
             }
           ],
