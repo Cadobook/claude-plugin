@@ -8,6 +8,7 @@
             "type": "oauth",
             "authorizationUrl": "https://dashboard.cadobook.com/oauth/authorize",
             "tokenUrl": "https://dashboard.cadobook.com/oauth/token",
+            "registrationUrl": "https://dashboard.cadobook.com/oauth/register",
             "client": {
               "mode": "dcr"
             },

@@ -11,6 +11,7 @@ cp -R skills "$root/skills"
 cp assets/icon.png "$root/assets/icon.png"
 cp assets/icon.png "$root/assets/logo.png"
 cp LICENSE "$root/"
+python3 openai/validate.py "$root" || { rm -rf "$tmp"; exit 1; }
 rm -f "$out"; out_abs="$(cd "$(dirname "$out")" && pwd)/$(basename "$out")"
 (cd "$tmp" && zip -qrX "$out_abs" cadobook -x '*.DS_Store')
 rm -rf "$tmp"
